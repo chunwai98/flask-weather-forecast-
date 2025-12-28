@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title%}weather{%endblock%}
+{%block content%}
+<form action="{{url_for('home')}}" method="post" >
+    <label for="">City</label><br>
+    <input type="text" name="city" placeholder="City" required="required">
+    <input type="submit">
+</form>
+{%endblock%}
